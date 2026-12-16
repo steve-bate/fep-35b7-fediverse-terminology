@@ -1,6 +1,6 @@
 ---
 slug: 35b7
-authors: Steve Bate <svc-fep@stevebate.net>
+authors: Steve Bate <fep@stevebate.net>
 type: informational
 status: DRAFT
 discussionsTo: https://github.com/steve-bate/fep-35b7-fediverse-terminology/issues
